@@ -1,0 +1,16 @@
+{
+  "name": "hook-and-cliff",
+  "version": "0.1.0",
+  "description": "Check AI drama premises, compare episode costs and keep series continuity.",
+  "author": {
+    "name": "Hook & Cliff",
+    "email": "support@hookandcliff.com"
+  },
+  "homepage": "https://www.hookandcliff.com/connector",
+  "license": "MIT",
+  "keywords": [
+    "short drama",
+    "production budgeting",
+    "story continuity"
+  ]
+}
