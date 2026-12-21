@@ -3,8 +3,9 @@
 Cross-agent plugins and skills for solo-founder speed: small, practical bundles
 that help AI agents build, ship, debug, and operate real products.
 
-This repository is both:
+This repository provides:
 
+- a Grok Build / Cursor marketplace for [Hook & Cliff](plugins/hook-and-cliff), via `.cursor-plugin/marketplace.json`
 - a Claude Code plugin marketplace, via `.claude-plugin/marketplace.json`
 - a Codex plugin marketplace, via `.agents/plugins/marketplace.json`
 

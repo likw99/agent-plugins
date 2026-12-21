@@ -1,0 +1,13 @@
+{
+  "name": "agent-plugins-marketplace",
+  "owner": {
+    "name": "likw99"
+  },
+  "plugins": [
+    {
+      "name": "hook-and-cliff",
+      "source": "plugins/hook-and-cliff",
+      "description": "Check AI drama premises, compare episode costs and keep series continuity."
+    }
+  ]
+}
